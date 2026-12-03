@@ -86,8 +86,9 @@ var lowPower = (navigator.deviceMemory && navigator.deviceMemory <= 2) ||
 function lite() { return slowLink || lowPower || isPhone; }
 /* owner, 5 Nov 2026: pages must be sharp from the first open. Phones were drawn at 1x on 2-3x screens
    (blurry text); now every device draws at its real pixel density, only weak devices / slow links less. */
-function dprCap() { return (slowLink || lowPower) ? 1.5 : 3; }
-function pixelCap() { return lowPower ? 3500000 : (isPhone ? 6500000 : 12000000); }
+/* owner, 3 Dec 2026: no soft pages anywhere - every device draws in HD (weak devices and slow links too) */
+function dprCap() { return 3; }
+function pixelCap() { return lowPower ? 6500000 : (isPhone ? 10000000 : 16000000); }
 function liveLimit() { return lite() ? 3 : 7; }
 
 /* ----------------------------------------------------------- app state */
@@ -388,14 +389,14 @@ function renderPage(i) {
       sizePage(p);
     }
     var css = scaleFor(p.base);
-    var dpr = Math.min(window.devicePixelRatio || 1, dprCap());
+    var dpr = Math.min(Math.max(window.devicePixelRatio || 1, 2), dprCap());   /* at least 2x, so ordinary monitors are crisp too */
     var w = Math.floor(p.base.width * css * dpr);
     var h = Math.floor(p.base.height * css * dpr);
     var area = w * h;
     var capped = pixelCap();
     if (area > capped) {
       var k = Math.sqrt(capped / area);
-      dpr = Math.max(0.6, dpr * k);
+      dpr = Math.max(1, dpr * k);
       w = Math.floor(p.base.width * css * dpr);
       h = Math.floor(p.base.height * css * dpr);
     }
