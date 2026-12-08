@@ -140,6 +140,82 @@
   "title": "High-Yield Clinical Recommendations - GTG 63: Antepartum Haemorrhage"
  },
  {
+  "id": "rfa-hy-nice-ng121-intrapartum-complex",
+  "title": "High-Yield Clinical Recommendations - NICE NG 121: Intrapartum Care - Medical Conditions and Obstetric Complications"
+ },
+ {
+  "id": "rfa-hy-nice-ng123-incontinence-prolapse",
+  "title": "High-Yield Clinical Recommendations - NICE NG 123: Urinary Incontinence and Pelvic Organ Prolapse"
+ },
+ {
+  "id": "rfa-hy-nice-ng126-ectopic-miscarriage",
+  "title": "High-Yield Clinical Recommendations - NICE NG 126: Ectopic Pregnancy and Miscarriage"
+ },
+ {
+  "id": "rfa-hy-nice-ng133-hypertension-pregnancy",
+  "title": "High-Yield Clinical Recommendations - NICE NG 133: Hypertension in Pregnancy"
+ },
+ {
+  "id": "rfa-hy-nice-ng137-twin-triplet-pregnancy",
+  "title": "High-Yield Clinical Recommendations - NICE NG 137: Twin and Triplet Pregnancy"
+ },
+ {
+  "id": "rfa-hy-nice-ng140-abortion-care",
+  "title": "High-Yield Clinical Recommendations - NICE NG 140: Abortion Care"
+ },
+ {
+  "id": "rfa-hy-nice-ng192-caesarean-birth",
+  "title": "High-Yield Clinical Recommendations - NICE NG 192: Caesarean Birth"
+ },
+ {
+  "id": "rfa-hy-nice-ng194-postnatal-care",
+  "title": "High-Yield Clinical Recommendations - NICE NG 194: Postnatal Care"
+ },
+ {
+  "id": "rfa-hy-nice-ng201-antenatal-care",
+  "title": "High-Yield Clinical Recommendations - NICE NG 201: Antenatal Care"
+ },
+ {
+  "id": "rfa-hy-nice-ng207-inducing-labour",
+  "title": "High-Yield Clinical Recommendations - NICE NG 207: Inducing Labour"
+ },
+ {
+  "id": "rfa-hy-nice-ng229-fetal-monitoring-labour",
+  "title": "High-Yield Clinical Recommendations - NICE NG 229: Fetal Monitoring in Labour"
+ },
+ {
+  "id": "rfa-hy-nice-ng235-intrapartum-care",
+  "title": "High-Yield Clinical Recommendations - NICE NG 235: Intrapartum Care"
+ },
+ {
+  "id": "rfa-hy-nice-ng23-menopause",
+  "title": "High-Yield Clinical Recommendations - NICE NG 23: Menopause"
+ },
+ {
+  "id": "rfa-hy-nice-ng255-sepsis-pregnancy",
+  "title": "High-Yield Clinical Recommendations - NICE NG 255: Suspected Sepsis in Pregnancy"
+ },
+ {
+  "id": "rfa-hy-nice-ng257-fertility-problems",
+  "title": "High-Yield Clinical Recommendations - NICE NG 257: Fertility Problems"
+ },
+ {
+  "id": "rfa-hy-nice-ng25-preterm-labour-birth",
+  "title": "High-Yield Clinical Recommendations - NICE NG 25: Preterm Labour and Birth"
+ },
+ {
+  "id": "rfa-hy-nice-ng3-diabetes-pregnancy",
+  "title": "High-Yield Clinical Recommendations - NICE NG 3: Diabetes in Pregnancy"
+ },
+ {
+  "id": "rfa-hy-nice-ng73-endometriosis",
+  "title": "High-Yield Clinical Recommendations - NICE NG 73: Endometriosis"
+ },
+ {
+  "id": "rfa-hy-nice-ng88-heavy-menstrual-bleeding",
+  "title": "High-Yield Clinical Recommendations - NICE NG 88: Heavy Menstrual Bleeding"
+ },
+ {
   "id": "rfa-tog-2023-hpv-independent-cervical",
   "title": "HPV-independent cervical cancer: summary"
  },
