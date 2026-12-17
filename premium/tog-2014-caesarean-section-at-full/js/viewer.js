@@ -24,6 +24,7 @@ var GATE       = cfg('gateReveal', true);
 var MASTERY    = cfg('mastery', 80);
 var BLUR_BLUR  = cfg('blurOnBlur', false);
 var BLOCK_PRNT = cfg('blockPrint', true);
+var PRINT_ON   = !BLOCK_PRNT && cfg('printButton', true);   /* owner, 22 Nov 2026: a Print tool in the reader */
 var SPEAK_ON   = cfg('readAloud', true);
 var THUMBS_ON  = cfg('thumbs', true);
 var SEND_INTER = cfg('reportInteractions', true);
@@ -2042,6 +2043,7 @@ function bind() {
   on(el('m-results'), 'click', function () { dom.menu.hidden = true; showResults(); });
   on(el('m-restart'), 'click', function () { dom.menu.hidden = true; restartAttempt(); });
   on(el('m-help'), 'click', function () { dom.menu.hidden = true; dom.help.hidden = false; });
+  if (PRINT_ON) { addPrintTool(); }
   on(el('m-fullscreen'), 'click', function () {
     dom.menu.hidden = true;
     var d = document.documentElement;
@@ -2216,6 +2218,89 @@ function bindKeys() {
       if (q && q.correct) { choose(q, e.key.toUpperCase()); }
     }
   });
+}
+
+/* ---------------------------------------------------------- print (owner, 22 Nov 2026)
+
+   The pages are canvases drawn on demand, so printing the screen would give
+   blank or half-drawn pages. "Print" draws every page once into a plain
+   image list kept off screen and prints only that. Inside the Telegram apps
+   (phone, tablet, Mac, Windows) the in-app browser has no print dialog, so the
+   document is opened in the device's own browser instead, with the reader's
+   ID in the link so the opening is still recorded under the same member. */
+
+var printing = false;
+function addPrintTool() {
+  var style = document.createElement('style');
+  style.textContent = '#print-sheet{display:none}' +
+    '@media print{html.rfa-print,html.rfa-print body{display:block !important;background:#fff !important;height:auto !important;overflow:visible !important}' +
+    'html.rfa-print body>*{display:none !important}html.rfa-print body>#print-sheet{display:block !important}' +
+    '#print-sheet img{display:block;width:100%;height:auto;page-break-after:always;break-after:page}#print-sheet img:last-child{page-break-after:auto;break-after:auto}' +
+    '@page{margin:6mm}}' +
+    '#print-wait{position:fixed;inset:0;z-index:2147483600;background:rgba(0,0,0,.55);display:flex;align-items:center;justify-content:center;font:15px/1.4 Arial,sans-serif;color:#fff;text-align:center;padding:20px}' +
+    '#print-wait div{background:#1f2937;border-radius:12px;padding:18px 22px;max-width:320px}';
+  document.head.appendChild(style);
+  /* owner, 22 Nov 2026: a direct Print button in the top bar, next to Bookmark; no save or download button */
+  var b = document.createElement('button'), mark = el('bookmark');
+  b.type = 'button'; b.id = 'print-btn'; b.title = 'Print'; b.setAttribute('aria-label', 'Print');
+  b.innerHTML = '<svg class="icon" viewBox="0 0 24 24"><path d="M7 9V4h10v5"/><rect x="4" y="9" width="16" height="7" rx="1.5"/><path d="M7 14h10v6H7z"/></svg>';
+  if (mark && mark.parentNode) { mark.parentNode.insertBefore(b, mark.nextSibling); } else if (dom.menu) { dom.menu.appendChild(b); }
+  on(b, 'click', function () { if (dom.menu) { dom.menu.hidden = true; } startPrint(); });
+  if (/[?&]print=1\b/.test(String(window.location.search))) { printOffer(); }
+}
+function inTelegramApp() {
+  var t = window.Telegram && window.Telegram.WebApp, p = t ? String(t.platform || '') : '';
+  if (!p && /tgWebAppPlatform=([a-z_]+)/.test(String(window.location.hash))) { p = RegExp.$1; }
+  return /^(ios|android|android_x|macos|tdesktop|unigram)$/.test(p);
+}
+function startPrint() {
+  if (printing || !state.doc) { return; }
+  if (inTelegramApp()) {
+    var id = String(window.RFA_PREMIUM_ID || ''), u = String(window.location.href).split('#')[0].split('?')[0];
+    u += '?print=1' + (id ? '&id=' + encodeURIComponent(id) : '');
+    var t = window.Telegram && window.Telegram.WebApp;
+    if (t && t.openLink) { t.openLink(u); } else { window.open(u, '_blank'); }
+    return;
+  }
+  printing = true;
+  var wait = document.createElement('div'); wait.id = 'print-wait';
+  wait.innerHTML = '<div>Preparing pages for printing&hellip; <b id="print-n">0</b> / ' + state.total + '</div>';
+  document.body.appendChild(wait);
+  var old = el('print-sheet'); if (old) { old.parentNode.removeChild(old); }
+  var sheet = document.createElement('div'); sheet.id = 'print-sheet'; document.body.appendChild(sheet);
+  var n = 0;
+  function next() {
+    if (n >= state.total) { return done(); }
+    state.doc.getPage(n + 1).then(function (page) {
+      var v1 = page.getViewport({ scale: 1 }), scale = Math.min(2.2, 1400 / v1.width), v = page.getViewport({ scale: scale });
+      var c = document.createElement('canvas'); c.width = Math.round(v.width); c.height = Math.round(v.height);
+      var g = c.getContext('2d'); g.fillStyle = '#fff'; g.fillRect(0, 0, c.width, c.height);
+      return page.render({ canvasContext: g, viewport: v }).promise.then(function () {
+        var img = document.createElement('img'); img.alt = 'Page ' + (n + 1); img.src = c.toDataURL('image/jpeg', 0.88);
+        sheet.appendChild(img); c.width = c.height = 0;
+        n++; var k = el('print-n'); if (k) { k.textContent = String(n); }
+        next();
+      });
+    }).then(null, function () { done(); });
+  }
+  function done() {
+    var w = el('print-wait'); if (w) { w.parentNode.removeChild(w); }
+    document.documentElement.classList.add('rfa-print');
+    var clean = function () { document.documentElement.classList.remove('rfa-print'); printing = false; window.removeEventListener('afterprint', clean); };
+    window.addEventListener('afterprint', clean);
+    /* the class only matters to the print stylesheet, so it may stay on if afterprint never comes */
+    setTimeout(function () { printing = false; window.print(); }, 300);
+  }
+  next();
+}
+function printOffer() {
+  var bar = document.createElement('div');
+  bar.style.cssText = 'position:fixed;left:0;right:0;bottom:0;z-index:2147483500;background:#e8f0fe;border-top:1px solid #9ab;padding:10px 12px;font:14px Arial,sans-serif;color:#222;display:flex;gap:10px;align-items:center;justify-content:center';
+  bar.innerHTML = '<span>Opened for printing.</span>';
+  var go = document.createElement('button'); go.type = 'button'; go.textContent = 'Print';
+  go.style.cssText = 'font:bold 14px Arial;padding:7px 18px;border:0;border-radius:8px;background:#2563eb;color:#fff;cursor:pointer';
+  on(go, 'click', function () { bar.parentNode.removeChild(bar); startPrint(); });
+  bar.appendChild(go); document.body.appendChild(bar);
 }
 
 /* ---------------------------------------------------------- extra guards */

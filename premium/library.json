@@ -500,6 +500,14 @@
   "title": "MRCPI OSCE Daily Task 18 Nov 2026 - Fetal Growth Restriction at 32 Weeks (Long Case)"
  },
  {
+  "id": "mrcpi-osce-task-2026-12-19-forceps",
+  "title": "MRCPI OSCE Daily Task 19 Dec 2026 - Forceps Delivery in a Primigravida (SD)"
+ },
+ {
+  "id": "mrcpi-osce-task-2026-12-19-operative",
+  "title": "MRCPI OSCE Daily Task 19 Dec 2026 - Operative Vaginal Delivery - Prolonged Second Stage with Inadequate Epidural Analgesia (SD)"
+ },
+ {
   "id": "mrcpi-osce-task-2026-11-19",
   "title": "MRCPI OSCE Daily Task 19 Nov 2026 - PPROM at 26 Weeks (SD)"
  },
@@ -514,6 +522,14 @@
  {
   "id": "mrcpi-osce-task-2026-11-02",
   "title": "MRCPI OSCE Daily Task 2 November 2026"
+ },
+ {
+  "id": "mrcpi-osce-task-2026-12-20-long-case",
+  "title": "MRCPI OSCE Daily Task 20 Dec 2026 - Prolonged Second Stage of Labor with Inadequate Epidural Analgesia (Long Case)"
+ },
+ {
+  "id": "mrcpi-osce-task-2026-12-20-sd",
+  "title": "MRCPI OSCE Daily Task 20 Dec 2026 - Prolonged Second Stage with Poor Maternal Effort (SD)"
  },
  {
   "id": "mrcpi-osce-task-2026-11-20",
