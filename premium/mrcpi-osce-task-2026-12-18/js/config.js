@@ -1,8 +1,8 @@
 window.RFA_CONFIG = {
   "id": "mrcpi-osce-task-2026-12-18",
   "title": "MRCPI OSCE Daily Task 18 Dec 2026 - Shoulder Dystocia in a Primigravida with GDM (SD)",
-  "src": "data/doc-a07d1425f922.dat",
-  "key": "Fn8ZPjuR2lkstwsxZK1RlblI",
+  "src": "data/doc-53380c94177e.dat",
+  "key": "cb9HGUtHPJqrVUtlu2nKxwdw",
   "quiz": false,
   "quizStartOn": false,
   "gateReveal": false,

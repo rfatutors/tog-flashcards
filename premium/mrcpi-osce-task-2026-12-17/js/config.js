@@ -1,8 +1,8 @@
 window.RFA_CONFIG = {
   "id": "mrcpi-osce-task-2026-12-17",
   "title": "MRCPI OSCE Daily Task 17 Dec 2026 - Breech Presentation in Advanced Labor (SD)",
-  "src": "data/doc-a02b12327821.dat",
-  "key": "OY9uvKAGxjMABgG1ryAGYU8P",
+  "src": "data/doc-a622219357c6.dat",
+  "key": "HNhsaZcLLBnsxACQ6wZ1EC1S",
   "quiz": false,
   "quizStartOn": false,
   "gateReveal": false,

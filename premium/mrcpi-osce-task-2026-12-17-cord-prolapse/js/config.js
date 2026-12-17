@@ -1,8 +1,8 @@
 window.RFA_CONFIG = {
   "id": "mrcpi-osce-task-2026-12-17-cord-prolapse",
   "title": "MRCPI OSCE Daily Task 17 Dec 2026 - Cord Prolapse Following ARM (SD)",
-  "src": "data/doc-fc58c4f2daa6.dat",
-  "key": "8rcGDjWKOW51AtJxUtSparhq",
+  "src": "data/doc-9f8e799f2d73.dat",
+  "key": "pqIwdZc9wfSK6GlUtXcu9mIH",
   "quiz": false,
   "quizStartOn": false,
   "gateReveal": false,
