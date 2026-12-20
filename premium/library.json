@@ -564,6 +564,14 @@
   "title": "MRCPI OSCE Daily Task 22 Nov 2026 - FGM in Pregnancy (SPT)"
  },
  {
+  "id": "mrcpi-osce-task-2026-12-23-sd",
+  "title": "MRCPI OSCE Daily Task 23 Dec 2026 - Placenta Accreta Spectrum (PAS) (SD)"
+ },
+ {
+  "id": "mrcpi-osce-task-2026-12-23-long-case",
+  "title": "MRCPI OSCE Daily Task 23 Dec 2026 - Placenta Accreta Spectrum with Placenta Previa, LGA and Polyhydramnios (Long Case)"
+ },
+ {
   "id": "mrcpi-osce-task-2026-11-23",
   "title": "MRCPI OSCE Daily Task 23 Nov 2026 - Suspected MCDA Twin Pregnancy at 11 Weeks (SD)"
  },
