@@ -428,6 +428,18 @@
   "title": "MRCPI OSCE Daily Task 1 Dec 2026 - Pregnancy with Previous Coarctation of the Aorta Repair (SD)"
  },
  {
+  "id": "mrcpi-osce-task-2027-01-01-sd-adolescent",
+  "title": "MRCPI OSCE Daily Task 1 Jan 2027 - Emergency Contraception in an Adolescent (SD)"
+ },
+ {
+  "id": "mrcpi-osce-task-2027-01-01-spt",
+  "title": "MRCPI OSCE Daily Task 1 Jan 2027 - Emergency Contraception in an Obese Woman (SPT)"
+ },
+ {
+  "id": "mrcpi-osce-task-2027-01-01-sd-postpartum",
+  "title": "MRCPI OSCE Daily Task 1 Jan 2027 - Postpartum Contraception Following Caesarean Section (SD)"
+ },
+ {
   "id": "mrcpi-osce-task-2026-12-10-sd",
   "title": "MRCPI OSCE Daily Task 10 Dec 2026 - Beta Thalassaemia in Pregnancy (SD)"
  },
@@ -522,6 +534,14 @@
  {
   "id": "mrcpi-osce-task-2026-12-02-sd",
   "title": "MRCPI OSCE Daily Task 2 Dec 2026 - Mitral Stenosis in Pregnancy at 16 Weeks (SD)"
+ },
+ {
+  "id": "mrcpi-osce-task-2027-01-02-sd",
+  "title": "MRCPI OSCE Daily Task 2 Jan 2027 - Infertility with Suspected PCOS (SD)"
+ },
+ {
+  "id": "mrcpi-osce-task-2027-01-02-spt",
+  "title": "MRCPI OSCE Daily Task 2 Jan 2027 - PCOS: Metabolic Risks and Long-Term Management (SPT)"
  },
  {
   "id": "mrcpi-osce-task-2026-11-02",
@@ -630,6 +650,22 @@
  {
   "id": "mrcpi-osce-task-2026-11-03",
   "title": "MRCPI OSCE Daily Task 3 November 2026"
+ },
+ {
+  "id": "mrcpi-osce-task-2026-12-30-sd-ais",
+  "title": "MRCPI OSCE Daily Task 30 Dec 2026 - Androgen Insensitivity Syndrome (SD)"
+ },
+ {
+  "id": "mrcpi-osce-task-2026-12-30-sd-menopause",
+  "title": "MRCPI OSCE Daily Task 30 Dec 2026 - Menopause and HRT Counselling (SD)"
+ },
+ {
+  "id": "mrcpi-osce-task-2026-12-30-sd-amenorrhea",
+  "title": "MRCPI OSCE Daily Task 30 Dec 2026 - Primary Amenorrhea (SD)"
+ },
+ {
+  "id": "mrcpi-osce-task-2026-12-31-sd",
+  "title": "MRCPI OSCE Daily Task 31 Dec 2026 - Chlamydia Infection: Diagnosis, Counselling and Fertility Concerns (SD)"
  },
  {
   "id": "mrcpi-osce-task-2026-12-04-sd",
