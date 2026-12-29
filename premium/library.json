@@ -648,6 +648,14 @@
   "title": "MRCPI OSCE Daily Task 3 Dec 2026 - Hepatitis B in Pregnancy (SD)"
  },
  {
+  "id": "mrcpi-osce-task-2027-01-03-spt",
+  "title": "MRCPI OSCE Daily Task 3 Jan 2027 - Sexual Assault (SPT)"
+ },
+ {
+  "id": "mrcpi-osce-task-2027-01-03-sd",
+  "title": "MRCPI OSCE Daily Task 3 Jan 2027 - Sexual Assault: Acute Presentation with Vaginal Bleeding and Altered Consciousness (SD)"
+ },
+ {
   "id": "mrcpi-osce-task-2026-11-03",
   "title": "MRCPI OSCE Daily Task 3 November 2026"
  },
@@ -676,12 +684,20 @@
   "title": "MRCPI OSCE Daily Task 4 Dec 2026 - Counselling a Woman with Morbid Obesity in Pregnancy (SPT)"
  },
  {
+  "id": "mrcpi-osce-task-2027-01-04-sd",
+  "title": "MRCPI OSCE Daily Task 4 Jan 2027 - Hysterosalpingography (HSG) (SD)"
+ },
+ {
   "id": "mrcpi-osce-task-2026-12-05-sd-sjogren",
   "title": "MRCPI OSCE Daily Task 5 Dec 2026 - Sj\u00f6gren's Syndrome and Rheumatic Disease in Pregnancy (SD)"
  },
  {
   "id": "mrcpi-osce-task-2026-12-05-sd-sle",
   "title": "MRCPI OSCE Daily Task 5 Dec 2026 - Systemic Lupus Erythematosus (SLE) in Pregnancy (SD)"
+ },
+ {
+  "id": "mrcpi-osce-task-2027-01-05-sd",
+  "title": "MRCPI OSCE Daily Task 5 Jan 2027 - Elective Egg Freezing: Fertility Preservation (SD)"
  },
  {
   "id": "mrcpi-osce-task-2026-11-05",
@@ -692,12 +708,32 @@
   "title": "MRCPI OSCE Daily Task 6 Dec 2026 - Chronic Kidney Disease and Chronic Hypertension in Pregnancy (SD)"
  },
  {
+  "id": "mrcpi-osce-task-2027-01-06-sd-azoospermia",
+  "title": "MRCPI OSCE Daily Task 6 Jan 2027 - Azoospermia and Male Infertility (SD)"
+ },
+ {
+  "id": "mrcpi-osce-task-2027-01-06-sd-turner",
+  "title": "MRCPI OSCE Daily Task 6 Jan 2027 - Turner Syndrome and Fertility (SD)"
+ },
+ {
   "id": "mrcpi-osce-task-2026-12-07-sd",
   "title": "MRCPI OSCE Daily Task 7 Dec 2026 - Maternal Collapse Secondary to Antepartum Haemorrhage (APH) (SD)"
  },
  {
+  "id": "mrcpi-osce-task-2027-01-07-long-case",
+  "title": "MRCPI OSCE Daily Task 7 Jan 2027 - Endometriosis with Infertility (Long Case)"
+ },
+ {
+  "id": "mrcpi-osce-task-2027-01-07-sd",
+  "title": "MRCPI OSCE Daily Task 7 Jan 2027 - Endometriosis with Infertility (SD)"
+ },
+ {
   "id": "mrcpi-osce-task-2026-12-08-sd",
   "title": "MRCPI OSCE Daily Task 8 Dec 2026 - Varicella Exposure and Infection in Pregnancy (SD)"
+ },
+ {
+  "id": "mrcpi-osce-task-2027-01-08-sd",
+  "title": "MRCPI OSCE Daily Task 8 Jan 2027 - Chronic Pelvic Pain Management (SD)"
  },
  {
   "id": "mrcpi-osce-task-2026-11-08",
@@ -710,6 +746,10 @@
  {
   "id": "mrcpi-osce-task-2026-12-09-long-case",
   "title": "MRCPI OSCE Daily Task 9 Dec 2026 - Gestational Diabetes with Suspected Fetal Macrosomia and Polyhydramnios (Long Case)"
+ },
+ {
+  "id": "mrcpi-osce-task-2027-01-09-spt",
+  "title": "MRCPI OSCE Daily Task 9 Jan 2027 - Chronic Pelvic Pain with Negative Laparoscopy (SPT)"
  },
  {
   "id": "mrcpi-osce-task-2026-11-09",
